@@ -1,0 +1,45 @@
+/* Basic page style */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f6ff;
+    color: #333333;
+    margin: 0;
+}
+
+/* Navigation menu */
+nav {
+    background-color: #234a84;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav h2 {
+    color: white;
+    margin-top: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+/* Website sections */
+section {
+    background-color: white;
+    margin: 20px auto;
+    padding: 25px;
+    width: 80%;
+    border-radius: 8px;
+}
+
+/* Headings */
+h1, h2 {
+    color: #234a84;
+}
+
+/* Profile picture */
+img {
+    border-radius: 50%;
+}
